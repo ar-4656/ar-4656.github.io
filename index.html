@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BNL Onboarding Hub</title><meta name="description" content="Beaconhouse Newlands Lahore: first-week guide for MYP 1–5 students and parents. Hours, campus map, bell schedule, FAQ and contacts."><meta property="og:title" content="BNL Onboarding Hub">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f2f5fb;--card:#fff;--ink:#0f1f3d;--mut:#55627d;--line:#dbe2f0;--red:#c8102e;--gold:#f5b800;--teal:#0e7c86;--nav:#0f1f3d;--navink:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1327;--card:#14213f;--ink:#eef2fb;--mut:#a3b0cc;--line:#26365c;--red:#ff4d63;--nav:#050b19}}
+:root[data-theme="dark"]{--bg:#0a1327;--card:#14213f;--ink:#eef2fb;--mut:#a3b0cc;--line:#26365c;--red:#ff4d63;--nav:#050b19}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,sans-serif;margin:0;line-height:1.1}
+header{background:var(--nav);color:var(--navink);border-bottom:4px solid var(--gold)}
+.top{max-width:1100px;margin:auto;padding:16px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:46px;height:46px;border-radius:14px;background:var(--red);display:grid;place-items:center;font:800 17px 'Bricolage Grotesque',sans-serif}
+.brand b{font:800 20px 'Bricolage Grotesque',sans-serif;display:block}
+.brand span{font-size:13px;opacity:.75}
+#clock{font-size:14px;background:rgba(255,255,255,.1);padding:6px 12px;border-radius:99px}
+nav{max-width:1100px;margin:auto;padding:0 20px 14px;display:flex;gap:8px;overflow-x:auto}
+nav a{color:var(--navink);text-decoration:none;padding:8px 16px;border-radius:99px;white-space:nowrap;font-weight:600;font-size:15px;border:1px solid rgba(255,255,255,.25)}
+nav a.on{background:var(--gold);color:#0f1f3d;border-color:var(--gold)}
+nav a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+main{max-width:1100px;margin:auto;padding:24px 20px 56px}
+.view{display:none}.view.on{display:block}
+.grid{display:grid;gap:18px;grid-template-columns:1.4fr 1fr}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.hero{background:linear-gradient(135deg,#0f1f3d,#1d3a78);color:#fff;border:0}
+.hero h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:6px 0 12px}
+.hero p{max-width:52ch;opacity:.85;margin:0 0 18px}
+h2{font-size:24px;font-weight:800;margin-bottom:12px}
+.btn{display:inline-block;border:0;border-radius:12px;padding:11px 18px;font:600 15px Figtree,sans-serif;cursor:pointer;background:var(--red);color:#fff;text-decoration:none}
+.btn.alt{background:rgba(255,255,255,.14);color:#fff}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;font:600 14px Figtree,sans-serif;cursor:pointer}
+.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.houses{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.house{border-radius:14px;padding:16px;font:800 17px 'Bricolage Grotesque',sans-serif;color:#fff}
+.sub{color:var(--mut);font-size:14px;margin:0 0 12px}
+.hours{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-weight:600}
+#status{display:inline-block;padding:4px 12px;border-radius:99px;font-size:13px;font-weight:600;color:#fff;background:var(--teal)}
+#status.closed{background:var(--mut)}
+.chk{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
+.chk input{width:20px;height:20px;margin-top:2px;accent-color:var(--teal)}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:6px}
+.bar i{display:block;height:100%;width:0;background:var(--teal);transition:width .3s}
+.zones{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.zone{text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;color:var(--ink);font:inherit}
+.zone.sel{border-color:var(--red)}
+.zone b{display:block;font:800 17px 'Bricolage Grotesque',sans-serif}
+.code{display:inline-block;margin-top:8px;font-size:12px;font-weight:600;background:var(--ink);color:var(--bg);padding:2px 10px;border-radius:6px}
+input[type=text],input[type=time],textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
+textarea{width:100%;min-height:150px;resize:vertical}
+.per{display:grid;grid-template-columns:70px 1fr auto auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.per span{font-size:12px;font-weight:600;padding:3px 8px;border-radius:6px;background:var(--line);text-align:center}
+.per.br span{background:var(--red);color:#fff}
+.per.on{background:rgba(245,184,0,.2);border-radius:10px}
+@media(max-width:600px){.per{grid-template-columns:1fr 1fr}.per input[type=text]{grid-column:1/-1}}
+.tile{padding:14px 0;border-top:1px solid var(--line)}
+.tile b{display:block}
+body{background-image:radial-gradient(color-mix(in srgb,var(--ink) 12%,transparent) 1.1px,transparent 1.3px);background-size:22px 22px}
+::selection{background:var(--gold);color:#0f1f3d}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;box-shadow:0 8px 24px -8px rgba(5,11,25,.5);background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--nav)}
+.card{box-shadow:0 1px 2px rgba(15,31,61,.06),0 10px 26px -14px rgba(15,31,61,.25);transition:transform .22s,box-shadow .22s,border-color .22s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 36px -14px rgba(15,31,61,.35);border-color:color-mix(in srgb,var(--gold) 70%,var(--line))}
+.card:has(input,textarea,.card):hover{transform:none;box-shadow:0 1px 2px rgba(15,31,61,.06),0 10px 26px -14px rgba(15,31,61,.25);border-color:var(--line)}
+.hero{background-image:radial-gradient(circle at 92% 8%,rgba(245,184,0,.38),transparent 42%),radial-gradient(circle at 5% 110%,rgba(200,16,46,.4),transparent 45%),linear-gradient(135deg,#0f1f3d,#1d3a78)}
+.btn,.pill,.zone,.house,nav a{transition:transform .18s cubic-bezier(.3,1.6,.5,1),box-shadow .18s,background .18s,color .18s,border-color .18s;cursor:pointer}
+.btn:hover,.pill:hover,.zone:hover,.house:hover{transform:translateY(-2px) scale(1.04);box-shadow:0 10px 20px -8px rgba(15,31,61,.45)}
+.btn:active,.pill:active,.zone:active,.house:active,nav a:active{transform:scale(.96);box-shadow:none}
+.btn:hover{background:#e0153a}.btn.alt:hover{background:rgba(255,255,255,.28)}
+.pill:hover,.zone:hover{border-color:var(--gold)}
+.house:hover{transform:translateY(-3px) rotate(-1.5deg) scale(1.06)}
+nav a:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}nav a.on:hover{background:var(--gold)}
+.zone.sel{box-shadow:0 0 0 4px color-mix(in srgb,var(--red) 22%,transparent)}
+.chk{transition:background .15s;border-radius:10px;padding-left:8px;padding-right:8px}.chk:hover{background:color-mix(in srgb,var(--gold) 16%,transparent)}
+.chk:has(input:checked){color:var(--mut);text-decoration:line-through}
+.per{transition:background .15s}.per:hover{background:color-mix(in srgb,var(--ink) 5%,transparent);border-radius:10px}
+.per.on{box-shadow:inset 4px 0 0 var(--gold);padding-left:10px}
+input:focus,textarea:focus{border-color:var(--teal);outline:0;box-shadow:0 0 0 3px color-mix(in srgb,var(--teal) 25%,transparent)}
+.view.on{animation:vin .35s ease}@keyframes vin{from{opacity:0;transform:translateY(10px)}}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);opacity:0;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:99px;font-weight:600;box-shadow:0 12px 30px -8px rgba(0,0,0,.45);transition:opacity .3s,transform .3s;pointer-events:none;z-index:40}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:0 20px 40px}
+::-webkit-scrollbar{height:8px;width:10px}::-webkit-scrollbar-thumb{background:var(--line);border-radius:9px}
+.card:hover{transform:none;box-shadow:0 1px 2px rgba(15,31,61,.06),0 10px 26px -14px rgba(15,31,61,.25);border-color:var(--line)}
+.house:hover{transform:translateY(-2px) scale(1.04)}
+.skip{position:absolute;left:12px;top:-60px;background:var(--gold);color:#0f1f3d;padding:10px 16px;border-radius:10px;font-weight:600;z-index:50;transition:top .2s}.skip:focus{top:12px}
+body{font-size:calc(16px*var(--fs,1))}.sub{font-size:calc(14px*var(--fs,1))}
+.tools{display:flex;gap:6px}.tools button{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:10px;padding:6px 11px;font:600 13px Figtree,sans-serif;cursor:pointer;transition:transform .18s,background .18s}.tools button:hover{background:rgba(255,255,255,.26);transform:translateY(-1px)}
+[data-layout=wide] main,[data-layout=wide] .top,[data-layout=wide] nav{max-width:1400px}
+[data-layout=tall] main,[data-layout=tall] .top,[data-layout=tall] nav{max-width:640px}[data-layout=tall] .grid{grid-template-columns:1fr}
+@media(orientation:landscape) and (max-height:520px){header{position:static}.grid{grid-template-columns:1.3fr 1fr}main{padding-top:14px}.hero h1{font-size:28px}}
+.fld{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;padding:12px 0;border-top:1px solid var(--line);align-items:center}.fld b{grid-column:1/-1}.fld .sub{margin:0 0 0 6px;font-weight:400}.fld input{width:100%}
+.btn[aria-disabled=true]{opacity:.4;pointer-events:none}
+details{border-top:1px solid var(--line);padding:12px 0}summary{cursor:pointer;font-weight:600}summary:hover{color:var(--red)}details p{margin:8px 0 0;color:var(--mut)}
+.dt{display:grid;grid-template-columns:160px 1fr auto;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+@media(max-width:600px){.dt,.fld{grid-template-columns:1fr 1fr}.dt input[type=text],.fld .btn{grid-column:1/-1}}
+textarea.ed{min-height:90px;margin-top:8px}
+@media print{header,nav,footer,#toast,.skip,.row button{display:none!important}body{background:#fff;color:#000}.view{display:none!important}.view.on{display:block!important}.card{box-shadow:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.btn:hover,.pill:hover,.zone:hover,.house:hover,nav a:hover,.card:hover{transform:none}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a><header><div class="top"><div class="brand"><div class="logo">BNL</div><div><b>BNL Onboarding Hub</b><span>Beaconhouse Newlands Lahore · MYP 1–5 student and parent guide</span></div></div><div id="clock"></div><div class="tools"><button id="fm" aria-label="Smaller text">A−</button><button id="fp" aria-label="Larger text">A+</button><button id="lay" aria-label="Change page layout">Layout: Auto</button></div></div>
+<nav id="nav"><a href="#home">Home</a><a href="#map">Campus map</a><a href="#timetable">Timetable</a><a href="#myp">MYP and houses</a><a href="#help">Help and uniform</a><a href="#faq">FAQ</a><a href="#dates">Key dates</a></nav></header>
+<main id="main" tabindex="-1">
+<section class="view" id="v-home"><div class="grid">
+<div style="display:grid;gap:18px">
+<div class="card hero"><h1>Start your first week at Beaconhouse Newlands with confidence</h1><p>Everything new MYP 1–5 families need: hours, rooms, the bell schedule, grading and uniform.</p><a class="btn" href="#timetable">See the bell schedule</a> <a class="btn alt" href="#myp">How MYP grading works</a></div>
+<div class="card"><h2>The four houses</h2><div class="houses"><div class="house" style="background:#e8b900;color:#1a1a1a">Baltit</div><div class="house" style="background:#0f8bc4">Rohtas</div><div class="house" style="background:#13915a">Ranikot</div><div class="house" style="background:#c8102e">Sandimand</div></div></div></div>
+<div style="display:grid;gap:18px;align-content:start">
+<div class="card"><h2>School hours</h2><span id="status"></span><div class="hours" style="margin-top:12px"><span>Monday to Thursday</span><span>07:45 – 15:30</span></div><div class="hours"><span>Friday</span><span>07:45 – 12:30</span></div><p class="sub">Mon and Thu end with Sports Club (13:50–15:30). Tue and Wed have one lesson after break, then Normal Club (14:40–15:30).</p></div>
+<div class="card"><h2>First-week checklist</h2><div class="bar"><i id="pb"></i></div><p class="sub" id="pt"></p>
+<label class="chk"><input type="checkbox" data-k="0">Review short break (10:30–10:50), long break (13:20–13:50) and club times</label>
+<label class="chk"><input type="checkbox" data-k="1">Find the science labs, computer lab and design studio, MYP block and field on the map</label>
+<label class="chk"><input type="checkbox" data-k="2">Sign in to ManageBac and Google Classroom and check the MYP bands</label>
+<label class="chk"><input type="checkbox" data-k="3">Confirm your house colour and daily and sports uniform rules</label></div>
+<div class="card"><h2>For parents</h2><p class="sub" id="ppt"></p>
+<label class="chk pk"><input type="checkbox">Save the school contacts to your phone (Help tab)</label>
+<label class="chk pk"><input type="checkbox">Check you can see your child’s ManageBac updates</label>
+<label class="chk pk"><input type="checkbox">Add key dates to your calendar (Key dates tab)</label>
+<label class="chk pk"><input type="checkbox">Confirm uniform, ID card and drop-off plans</label></div></div></div></section>
+
+<section class="view" id="v-map"><div class="card"><h2>Campus map</h2><p class="sub">Plot 632 I, FFJ5+86R, Sector J, DHA Phase 6, Lahore. Tap a zone for details.</p>
+<div class="row"><input type="text" id="q" placeholder="Search a room, lab or field" aria-label="Search zones"></div><div class="row" id="filters"></div>
+<div class="zones" id="zones"></div></div>
+<div class="card" style="margin-top:18px" id="zinfo"></div></section>
+
+<section class="view" id="v-timetable"><div class="card"><h2>Bell schedule</h2><p class="sub">Edit any lesson name or time. Your changes are saved in this browser.</p>
+<div class="row" id="days"></div><div class="row"><label>Check a time <input type="time" id="chk" value="10:40"></label><b id="chkout"></b></div><div id="periods"></div><button class="pill" id="reset" style="margin-top:12px">Reset defaults</button></div></section>
+
+<section class="view" id="v-myp"><div class="grid"><div class="card"><h2>MYP 1–5 achievement levels</h2><p class="sub">Pick a band to see what it means. Scores run from 1 to 8 across Criteria A–D.</p><div class="row" id="bands"></div><div class="card" style="background:var(--bg)" id="bandinfo"></div></div>
+<div class="card"><h2>Portals and houses</h2><div class="tile"><b>ManageBac</b><span class="sub">Unit overviews, assessment criteria, task deadlines and reports.</span></div><div class="tile"><b>Google Classroom</b><span class="sub">Daily slides, worksheets, announcements and assignment submissions.</span></div></div></div></section>
+
+<section class="view" id="v-help"><div class="grid"><div class="card"><h2>Uniform and contacts</h2><div class="tile"><b>Regular and club uniform</b><span class="sub">Wear the neat BNL uniform every day, with clean polished shoes and a visible ID card. Sports uniform applies on designated PE and Sports days.</span></div></div><div class="card" style="grid-column:1/-1"><h2>School contacts</h2><p class="sub">Type each number or email into its box. They stay on this device, and Call lights up once a number is added.</p><div id="contacts"></div></div>
+<div class="card"><h2>Your notes</h2><p class="sub">Locker and room reminders, club choices, questions for teachers. Saved on this device only.</p><textarea id="notes" aria-label="Personal notes"></textarea></div></div></section>
+<section class="view" id="v-faq"><div class="card"><h2>Frequently asked questions</h2><p class="sub">Quick answers for new MYP 1–5 families.</p><div class="row"><input type="text" id="fq" placeholder="Search questions" aria-label="Search questions"></div><div id="faqs"></div></div></section>
+<section class="view" id="v-dates"><div class="card"><h2>Key dates</h2><p class="sub">Add term dates, exams and events. Add to calendar lights up once a row has a date and a name.</p><div id="dts"></div></div></section>
+</main>
+<footer>BNL Onboarding Hub · Beaconhouse Newlands Lahore</footer><div id="toast" role="status" aria-live="polite"></div>
+<script>
+const $=s=>document.querySelector(s);
+const st={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('show'),2200)}
+const views=['home','map','timetable','myp','help','faq','dates'];
+function route(){const h=location.hash.slice(1);const v=views.includes(h)?h:'home';views.forEach(n=>$('#v-'+n).classList.toggle('on',n===v));document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.hash==='#'+v));}
+addEventListener('hashchange',route);route();
+const pad=n=>String(n).padStart(2,'0'),mins=t=>{const[a,b]=t.split(':');return +a*60+ +b};
+function tick(){const d=new Date(),m=d.getHours()*60+d.getMinutes(),w=d.getDay();$('#clock').textContent=d.toLocaleDateString('en-GB',{weekday:'short'})+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+const end=w===5?750:930,open=w>=1&&w<=5&&m>=465&&m<end,s=$('#status');s.textContent=open?'School is in session':'School is closed right now';s.className=open?'':'closed'}
+tick();setInterval(tick,30000);
+// checklist
+const cks=st.get('ck',[0,0,0,0]),boxes=[...document.querySelectorAll('.chk:not(.pk) input')];
+function ckui(){const n=cks.reduce((a,b)=>a+b,0);$('#pb').style.width=n*25+'%';$('#pt').textContent=n+' of 4 done'}
+boxes.forEach((b,i)=>{b.checked=!!cks[i];b.onchange=()=>{cks[i]=b.checked?1:0;st.set('ck',cks);ckui();if(cks.every(Boolean))toast('All set for week one. Well done!')}});ckui();
+// map
+const Z=[['Science Lab 1 and 2','Ground floor, Science Wing','LAB-SCI','Labs','Practical laboratory space for MYP 1–5 Sciences. Wear lab coats during experiments and follow teacher safety instructions.'],
+['Computer Lab 1 and Design Studio','1st floor, Tech Wing','TECH-101','Labs','Computing and design lessons.'],
+['MYP Block A and Humanities','1st and 2nd floor, Main Academic Wing','BLK-A','MYP','Main MYP classrooms and humanities rooms.'],
+['MYP Office and Admin Desk','Block B, ground floor','ADM-BNL','Office','Timetable and admin questions.'],
+['Canteen and Courtyard','Central Plaza','CANTEEN','Office','Break-time food and meeting space.'],
+['Football Field and Sports Courts','East side','EAST-FLD','Sports','Outdoor sports and Sports Club sessions.']];
+const F=['All','Labs','MYP','Office','Sports'],FL={All:'All zones',Labs:'Labs and design',MYP:'MYP classrooms',Office:'Office and canteen',Sports:'Sports and field'};
+let fil='All',sel=0;
+function zui(){const q=$('#q').value.toLowerCase();$('#filters').innerHTML=F.map(f=>`<button class="pill ${f===fil?'on':''}" data-f="${f}">${FL[f]}</button>`).join('');
+const L=Z.map((z,i)=>[z,i]).filter(([z])=>(fil==='All'||z[3]===fil)&&(z.join(' ').toLowerCase().includes(q)));
+$('#zones').innerHTML=L.length?L.map(([z,i])=>`<button class="zone ${i===sel?'sel':''}" data-i="${i}"><b>${z[0]}</b><span class="sub">${z[1]}</span><span class="code">${z[2]}</span></button>`).join(''):'<p class="sub">No zone matches. Clear the search or pick another filter.</p>';
+const z=Z[sel];$('#zinfo').innerHTML=`<h2>${z[0]}</h2><p class="sub">${z[1]} · code ${z[2]}</p><p>${sel===0?z[4]:'Details to be added by the school.'}</p>`}
+$('#filters').onclick=e=>{if(e.target.dataset.f){fil=e.target.dataset.f;zui()}};$('#zones').onclick=e=>{const b=e.target.closest('.zone');if(b){sel=+b.dataset.i;zui();$('#zinfo').scrollIntoView({behavior:'smooth',block:'nearest'})}};$('#q').oninput=zui;zui();
+// timetable
+const base=[['Lesson 1','07:45','08:35'],['Lesson 2','08:35','09:25'],['Lesson 3','09:25','10:15'],['Short break','10:30','10:50',1],['Lesson 4','10:50','11:40'],['Lesson 5','11:40','12:30'],['Lesson 6','12:30','13:20'],['Long break','13:20','13:50',1]];
+const D={mt:['Mon and Thu · Sports Club',[...base,['Sports Club','13:50','15:30']]],tw:['Tue and Wed · Normal Club',[...base,['Lesson 7','13:50','14:40'],['Normal Club','14:40','15:30']]],f:['Friday · No club',base.slice(0,6)]};
+let day='mt',data=st.get('tt',{});
+const rows=()=>data[day]||D[day][1];
+function tui(){$('#days').innerHTML=Object.keys(D).map(k=>`<button class="pill ${k===day?'on':''}" data-d="${k}">${D[k][0]}</button>`).join('');
+const w=new Date(),nm=w.getHours()*60+w.getMinutes(),td={1:'mt',2:'tw',3:'tw',4:'mt',5:'f'}[w.getDay()],cur=td===day?rows().findIndex(x=>nm>=mins(x[1])&&nm<mins(x[2])):-1;
+$('#periods').innerHTML=rows().map((r,i)=>`<div class="per ${r[3]?'br':''} ${i===cur?'on':''}" data-i="${i}"><span>${r[3]?'Break':'Class'}</span><input type="text" value="${r[0]}" data-c="0" aria-label="Name"><input type="time" value="${r[1]}" data-c="1"><input type="time" value="${r[2]}" data-c="2"></div>`).join('');chkr()}
+function chkr(){const m=mins($('#chk').value||'00:00'),r=rows(),i=r.findIndex(x=>m>=mins(x[1])&&m<mins(x[2]));$('#chkout').textContent=i<0?'No period at this time':'At '+$('#chk').value+': '+r[i][0]}
+$('#days').onclick=e=>{if(e.target.dataset.d){day=e.target.dataset.d;tui()}};
+$('#periods').oninput=e=>{const p=e.target.closest('.per');if(!p)return;const r=JSON.parse(JSON.stringify(rows()));r[+p.dataset.i][+e.target.dataset.c]=e.target.value;data[day]=r;st.set('tt',data);chkr()};
+$('#chk').oninput=chkr;$('#reset').onclick=()=>{delete data[day];st.set('tt',data);tui();toast('Default times restored')};tui();
+// MYP
+const B=[['7–8','High','Consistent, high-quality work: thorough, well-reasoned understanding, accurate use of concepts and skills, and clear reflection across the criteria.'],['5–6','Solid',''],['3–4','Developing',''],['1–2','Starting','']];
+let bi=0;function bui(){$('#bands').innerHTML=B.map((b,i)=>`<button class="pill ${i===bi?'on':''}" data-i="${i}">${b[0]} (${b[1]})</button>`).join('');$('#bandinfo').innerHTML=`<b>Scores ${B[bi][0]}: ${B[bi][1]}</b><textarea class="ed" aria-label="Band description" placeholder="Add the school’s official description for this band">${bt[bi]??B[bi][2]}</textarea>`}
+let bt=st.get('bt',{});$('#bandinfo').oninput=e=>{bt[bi]=e.target.value;st.set('bt',bt)};
+$('#bands').onclick=e=>{if(e.target.dataset.i){bi=+e.target.dataset.i;bui()}};bui();
+// parents, contacts, dates, faq, layout, text size
+const pk=st.get('pk',[0,0,0,0]),pkt=()=>$('#ppt').textContent=pk.reduce((a,c)=>a+c,0)+' of 4 done';
+document.querySelectorAll('.pk input').forEach((b,i)=>{b.checked=!!pk[i];b.onchange=()=>{pk[i]=b.checked?1:0;st.set('pk',pk);pkt()}});pkt();
+const CT=[['MYP coordinator','Timetables and MYP 1–5 guidance'],['Pastoral desk','Student support'],['Admin office','General questions'],['Other contact','Add a name in your notes']];
+let cd=st.get('ct',{});const tel=p=>p?'tel:'+p.replace(/[^+\d]/g,''):'#help';
+$('#contacts').innerHTML=CT.map((c,i)=>{const v=cd[i]||{};return `<div class="fld" data-i="${i}"><b>${c[0]}<span class="sub">${c[1]}</span></b><input type="tel" data-k="p" placeholder="Add phone number" value="${v.p||''}" aria-label="${c[0]} phone"><input type="email" data-k="e" placeholder="Add email" value="${v.e||''}" aria-label="${c[0]} email"><a class="btn" href="${tel(v.p)}" aria-disabled="${!v.p}">Call</a></div>`}).join('');
+$('#contacts').oninput=e=>{const f=e.target.closest('.fld');if(!f)return;const i=f.dataset.i;cd[i]=cd[i]||{};cd[i][e.target.dataset.k]=e.target.value;st.set('ct',cd);const a=f.querySelector('a');a.href=tel(cd[i].p);a.setAttribute('aria-disabled',!cd[i].p)};
+const glink=v=>{if(!(v.d&&v.t))return['#dates','true'];const e=new Date(v.d+'T00:00:00');e.setDate(e.getDate()+1);return['https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(v.t)+'&dates='+v.d.replace(/-/g,'')+'/'+e.getFullYear()+pad(e.getMonth()+1)+pad(e.getDate()),'false']};
+let dd=st.get('dt',[]);
+$('#dts').innerHTML=Array.from({length:6},(_,i)=>{const v=dd[i]||{},g=glink(v);return `<div class="dt" data-i="${i}"><input type="date" data-k="d" value="${v.d||''}" aria-label="Date"><input type="text" data-k="t" placeholder="Add event name" value="${v.t||''}" aria-label="Event name"><a class="btn" target="_blank" rel="noopener" href="${g[0]}" aria-disabled="${g[1]}">Add to calendar</a></div>`}).join('');
+$('#dts').oninput=e=>{const f=e.target.closest('.dt');if(!f)return;const i=f.dataset.i;dd[i]=dd[i]||{};dd[i][e.target.dataset.k]=e.target.value;st.set('dt',dd);const a=f.querySelector('a'),g=glink(dd[i]);a.href=g[0];a.setAttribute('aria-disabled',g[1])};
+const FQ=[['When does school start and end?','Monday to Thursday 07:45 to 15:30. Friday 07:45 to 12:30.'],['When are the breaks?','Short break 10:30 to 10:50 and long break 13:20 to 13:50. See the Timetable tab.'],['Where do I check grades and deadlines?','ManageBac shows unit overviews, assessment criteria, task deadlines and reports.'],['Where do I find slides and homework?','Google Classroom holds daily slides, worksheets, announcements and assignment submissions.'],['What do MYP scores mean?','Scores run from 1 to 8 across Criteria A to D. See the MYP and houses tab.'],['What do students wear?','The neat BNL uniform every day, with clean polished shoes and a visible ID card. Sports uniform applies on designated PE and Sports days.'],['Which house am I in?','The houses are Baltit, Rohtas, Ranikot and Sandimand. Confirm your house colour with the school.'],['Where is the science lab?','Ground floor, Science Wing. See the Campus map tab.'],['Who do I contact?','See School contacts on the Help and uniform tab.']];
+function faqui(){const q=$('#fq').value.toLowerCase(),L=FQ.filter(f=>(f[0]+f[1]).toLowerCase().includes(q));$('#faqs').innerHTML=L.length?L.map(f=>`<details><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join(''):'<p class="sub">No question matches. Try another word or check School contacts on the Help tab.</p>'}
+$('#fq').oninput=faqui;faqui();
+const LY=['auto','wide','tall'];let li=Math.max(0,LY.indexOf(st.get('ly','auto')));
+function lui(){const l=LY[li];l==='auto'?document.documentElement.removeAttribute('data-layout'):document.documentElement.dataset.layout=l;$('#lay').textContent='Layout: '+l[0].toUpperCase()+l.slice(1);st.set('ly',l)}
+$('#lay').onclick=()=>{li=(li+1)%3;lui();toast('Layout: '+LY[li])};lui();
+let fs=st.get('fs',1);const fz=()=>{document.documentElement.style.setProperty('--fs',fs);st.set('fs',fs)};
+$('#fm').onclick=()=>{fs=Math.max(.85,+(fs-.1).toFixed(2));fz()};$('#fp').onclick=()=>{fs=Math.min(1.4,+(fs+.1).toFixed(2));fz()};fz();
+// notes
+$('#notes').value=st.get('notes','');let nt;$('#notes').oninput=e=>{st.set('notes',e.target.value);clearTimeout(nt);nt=setTimeout(()=>toast('Notes saved'),700)};
+</script></body></html>
